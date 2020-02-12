@@ -2,8 +2,8 @@ In Looty you choose item properties to search with, via _Select Columns_ panel :
 
 ![column select image](https://github.com/Traf27/Looty-ref/raw/master/Tutorial/looty-select-columns-smaller.png)
 
-You do that by clicking buttons with respectable shorthand names of property. Which makes column show or hide.
-When you will choose more then 17-18 properities (for around 1200 px resolution width), creating that much columns, then grid will get horizontal scrolling.
+Clicking buttons with respectable shorthand names of property, makes column show or hide.
+When you will choose more then 17-18 properities (with around 1200 px resolution width), then grid will start scrolling horizontal.
 
 **Plus** and **minus** buttons on the left side of button rows **toggle on** or **off** all repectable properties columns.
 
