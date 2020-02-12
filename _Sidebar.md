@@ -1,2 +1,1 @@
-* Filters
-* Use Cases
+* Filters how-to
