@@ -5,7 +5,7 @@ Looty! A Datagrid interface to Path of Exile Inventories.
 
 ## What is Looty?
 
-Looty puts all your sweet Path of Exile loots into a **searchable datagrid**. If you have a stash of any size, there is no faster way to find a piece of loot in it that using Looty. It's an extension to Google Chrome (or Chromium) and is available for free in the Chrome Web Store here:
+Looty puts all your sweet Path of Exile loots into a **searchable datagrid**. If you have a stash of any size, there is no faster way to find a piece of loot in it than using Looty. It's an extension to Google Chrome (or Chromium) and is available for free in the Chrome Web Store here:
 
 [Chrome Web Store Page](https://chrome.google.com/webstore/detail/looty-stash-search-for-pa/ajfbflclpnpbjkfibijekgcombcgehbi)  
   
