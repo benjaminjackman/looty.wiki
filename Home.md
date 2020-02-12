@@ -1,6 +1,7 @@
 Looty! A Datagrid interface to Path of Exile Inventories.
 
 ![looty screenshot](https://raw.githubusercontent.com/Traf27/Looty-ref/master/Tutorial/looty-screenshot-smaller.png)
+[full-size picture]https://raw.githubusercontent.com/Traf27/Looty-ref/master/Tutorial/looty-screenshot-main.png)
 
 ## What is Looty?
 
@@ -49,3 +50,4 @@ Steal all your account info? No it doesn't do that, don't believe me? Well then 
 
 Menu where you choose affixes - **Column Select** button
 ![select columns menu](https://github.com/Traf27/Looty-ref/blob/master/Tutorial/looty-select-columns-smaller.png)
+[full-size picture](https://raw.githubusercontent.com/Traf27/Looty-ref/master/Tutorial/looty-select-columns.png)
