@@ -1,7 +1,7 @@
 Looty! A Datagrid interface to Path of Exile Inventories.
 
 ![looty screenshot](https://raw.githubusercontent.com/Traf27/Looty-ref/master/Tutorial/looty-screenshot-smaller.png)
-[full-size picture]https://raw.githubusercontent.com/Traf27/Looty-ref/master/Tutorial/looty-screenshot-main.png)
+[full-size picture](https://raw.githubusercontent.com/Traf27/Looty-ref/master/Tutorial/looty-screenshot-main.png)
 
 ## What is Looty?
 
