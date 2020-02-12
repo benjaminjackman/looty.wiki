@@ -33,9 +33,19 @@ We often forget about our treasures few weeks later. Looty will empower you with
 Steal all your account info? No it doesn't do that, don't believe me? Well then check out the source on github.
 
 ### Features:  
-* support for **seasonal **leagues from **day 1**
-* support for standard and private leagues of any kind - hardcore, ssf etc.
-* saving search queries
-* looking for upgrade gear for your character in stashed items
+1. support for **seasonal** (..., Blight, Metamorph) leagues from **day 1**
+1. support for standard and private leagues of any kind - hardcore, ssf etc.
+1. saving search queries
+1. looking for upgrade gear for your character in stashed items
+1. support **125** item **properties (affixes)** like 
+    * quality, 
+    * socket links and colors
+    * critical strike
+    * flat damage, 
+    * sum of all elemental resistances, 
+    * strength, intelect and dexterity 
+    * Evasion or Energy Shield with calculated influence from dexterity or inteligence
+    * and many more...
 
-
+Menu where you choose affixes - **Column Select** button
+![select columns menu](https://github.com/Traf27/Looty-ref/blob/master/Tutorial/looty-select-columns-smaller.png)
