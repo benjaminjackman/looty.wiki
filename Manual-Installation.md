@@ -34,4 +34,4 @@
 Happy looting!
 
 REMEMBER to **check if you have logged into to your account on pathofexile.com first**, 
-because - behind the scenes - browser extension shares authentication with this site.
+because - behind the scenes - browser extension shares authentication with this site, so if you are not logged, Looty will not be able to download your stash data.
