@@ -1,4 +1,4 @@
-In Looty you choose item properties to search with, via Column Select panel like :
+In Looty you choose item properties to search with, via _Select Columns_ panel :
 
 ![column select image](https://github.com/Traf27/Looty-ref/raw/master/Tutorial/looty-select-columns-smaller.png)
 
