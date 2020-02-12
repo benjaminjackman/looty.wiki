@@ -27,7 +27,7 @@
 1. choose **This Firefox** (top-left corner)
 1. choose **Temporary Load Add-on...**
 1. navigate to folder where you have unpacked Looty! to.
-1. select file **manifest.json******. Confirm
+1. select file **manifest.json**. Confirm
 
 --------
 
