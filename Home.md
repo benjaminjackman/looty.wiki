@@ -9,7 +9,7 @@ Looty puts all your sweet Path of Exile loots into a **searchable datagrid**. If
 
 [Chrome Web Store Page](https://chrome.google.com/webstore/detail/looty-stash-search-for-pa/ajfbflclpnpbjkfibijekgcombcgehbi)  
   
-Or you can download it manualy and install in opera or firefox with steps written [here](https://github.com/benjaminjackman/looty/wiki/Home/manual-installation).
+Or you can download it manualy and install in opera or firefox with steps written [here](https://github.com/benjaminjackman/looty/wiki/Home/Manual-installation).
 
 [Looty! version 0.2.1.77.zip](https://drive.google.com/open?id=1WlkYnujhnky1aqz9aYXqpWIwUSbZlSP4)
 
