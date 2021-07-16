@@ -1,4 +1,5 @@
 ## How to install for
+Extract build.zip to your directory of choice.
 
 ### Chrome:
 
