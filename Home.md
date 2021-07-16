@@ -10,7 +10,7 @@ Looty puts all your sweet Path of Exile loots into a **searchable datagrid**. If
   
 Or you can download it manualy and install in opera or firefox with steps written [here](https://github.com/benjaminjackman/looty/wiki/Manual-Installation).
 
-* [Download latest release of Looty! ver 0.2.1.79.zip](https://github.com/benjaminjackman/looty/releases/tag/0.2.1.79)
+* [Download latest release of Looty! ver 0.2.1.82](https://github.com/benjaminjackman/looty/releases/tag/0.2.1.82)
 
 ## How Looty! will help me?
 If your a **self-found** alta-holic with **too many stash tabs** and too little time to organize all your junk, than **Looty** is here to **help**.  
@@ -39,14 +39,14 @@ Steal all your account info? No it doesn't do that, don't believe me? Well then 
 1. support for standard and private leagues of any kind - hardcore, ssf etc.
 1. saving search queries
 1. looking for upgrade gear for your character in stashed items
-1. support **125** item **properties (affixes)** like 
+1. support more than **200** item **properties (affixes)** like 
     * quality, 
     * socket links and colors
     * critical strike
     * flat damage, 
     * sum of all elemental resistances, 
-    * strength, intelect and dexterity 
-    * Evasion or Energy Shield with calculated influence from dexterity or inteligence
+    * strength, intellect and dexterity 
+    * Evasion or Energy Shield with calculated influence from dexterity or intelligence
     * and many more...
 
 Menu where you choose affixes - **Column Select** button
