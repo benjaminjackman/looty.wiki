@@ -10,7 +10,7 @@ Looty puts all your sweet Path of Exile loots into a **searchable datagrid**. If
   
 Or you can download it manualy and install in opera or firefox with steps written [here](https://github.com/benjaminjackman/looty/wiki/Manual-Installation).
 
-* [Download latest release of Looty! ver 0.2.1.82](https://github.com/benjaminjackman/looty/releases/tag/0.2.1.82)
+* [Download latest release of Looty! ver 0.2.1.82](https://github.com/benjaminjackman/looty/releases/download/0.2.1.82/build.zip)
 
 ## How Looty! will help me?
 If your a **self-found** alta-holic with **too many stash tabs** and too little time to organize all your junk, than **Looty** is here to **help**.  
